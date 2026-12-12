@@ -39,6 +39,7 @@ main {
     border-radius: 0.4em;
     padding: 2em;
     color: white;
+    box-shadow: rgba(0, 0, 0, 0.25) 11px 38px 33px 8px;
 }
 
 .grid1 {
@@ -113,7 +114,6 @@ p {
     margin-left: -21em;
     padding-right: 3em;
     background-color: hsl(219, 29%, 14%);
-    background-color: hsl(219, 29%, 14%);
 }
 
 .grid5 {
@@ -131,4 +131,86 @@ p {
 
 .attribution a { 
     color: hsl(228, 45%, 44%); 
+}
+
+@media (max-width: 375px) {
+    /* body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        margin: 0;
+        background-color: hsl(214, 17%, 92%);
+    } */
+
+    header {
+        padding: 0em 2em;
+    }
+    
+    header, h1 {
+        text-align: center;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 1.5em auto;
+        padding: 0em 2em;
+        align-content: center;
+        justify-content: center;
+        align-items: center;
+        justify-items: center;
+    }
+    
+    .grid {
+        display: grid;
+        grid-template-columns: 2fr;
+        grid-template-rows: minmax(50px, auto);
+        gap: 1.5em;
+        margin: 0em 0em 1.5em;
+    }
+
+    .quotation_image {
+        display: none;
+    }
+    
+    .grid1,.grid2,.grid3,.grid4,.grid5 {
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        width: 100%;
+        height: 100%;
+        border-radius: 0.4em;
+        padding: 2em;
+        color: white;
+        box-shadow: 9px 14px 33px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .grid3 {
+        padding-right: 3.5em;
+    }
+
+    .grid3, .grid5 {
+        color: hsl(217, 19%, 35%);
+    }
+    .grid4 {
+        margin: 0em;
+        padding-right: 3em;
+        background-color: hsl(219, 29%, 14%);
+    }
+
+    .grid5 {
+        margin: 0em 2em;
+        padding-right: 2.3em;
+    }
+
+    .description1 {
+        font-size: 1.3rem;
+        font-weight: 500;
+    }
+
+    .description2 {
+        font-size: 0.84rem;
+        font-weight: 400;
+        color: hsl(0, 0%, 81%);
+    }
 }
